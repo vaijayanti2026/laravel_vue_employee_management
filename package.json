@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "npm run development",
+    "development": "webpack --config node_modules/laravel-mix/setup/webpack.config.js",
+    "watch": "webpack --config node_modules/laravel-mix/setup/webpack.config.js --watch",
+    "watch-poll": "webpack --config node_modules/laravel-mix/setup/webpack.config.js --watch --watch-options-poll=1000",
+    "hot": "webpack serve --config node_modules/laravel-mix/setup/webpack.config.js --hot",
+    "prod": "npm run production",
+    "production": "webpack --config node_modules/laravel-mix/setup/webpack.config.js --mode production"
+  },
+  "devDependencies": {
+    "axios": "^0.21",
+    "laravel-mix": "^5.0.9",
+    "lodash": "^4.17.19",
+    "vue": "^2.6.14",
+    "vue-loader": "^15.9.8",
+    "vue-router": "^3.6.5",
+    "vue-template-compiler": "^2.6.14"
+  }
+}
